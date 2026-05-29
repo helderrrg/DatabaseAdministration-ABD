@@ -1,0 +1,4 @@
+,idx_users_username_covering,idx_repository_owner_pushed_at,getRepositoryPage_changes_agg,repository_description_idx,idx_repository_languages_language_repo,baseline
+Throughput (txn/s),93.7924,711.1118000000001,91.8298,139.49859999999998,93.0368,62.962
+Total Latency (ms),170.89780000000002,22.4852,174.337,115.0214,171.7878,253.7308
+Abort Rate (%),0.0,0.0,0.0,0.0,0.0,0.0

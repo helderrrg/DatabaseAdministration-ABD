@@ -1,0 +1,4 @@
+,shared_buffers_256MB,shared_buffers_1GB,new_baseline,shared_buffers_4GB,shared_buffers_2GB,shared_buffers_500MB
+Throughput (txn/s),660.7502000000001,768.1539999999999,709.0186,678.1451999999999,686.7154,715.1154
+Total Latency (ms),23.242799999999995,21.1462,22.3906,23.6816,23.1928,22.385999999999996
+Abort Rate (%),0.0,0.0,0.0,0.0,0.0,0.0

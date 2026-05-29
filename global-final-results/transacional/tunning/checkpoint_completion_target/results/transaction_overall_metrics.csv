@@ -1,0 +1,4 @@
+,checkpoint_completion_target_0.8,new_baseline4,checkpoint_completion_target_1.0
+Throughput (txn/s),778.607,785.8073999999999,755.607
+Total Latency (ms),20.3072,20.4096,21.349
+Abort Rate (%),0.0,0.0,0.0

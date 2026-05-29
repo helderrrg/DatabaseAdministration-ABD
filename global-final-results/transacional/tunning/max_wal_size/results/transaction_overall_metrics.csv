@@ -1,0 +1,4 @@
+,max_wal_size_4GB,new_baseline3,max_wal_size_8GB,max_wal_size_3GB
+Throughput (txn/s),803.1003999999999,708.8704,707.2876,811.9534
+Total Latency (ms),20.069200000000002,21.936600000000002,22.5396,19.6034
+Abort Rate (%),0.0,0.0,0.0,0.0

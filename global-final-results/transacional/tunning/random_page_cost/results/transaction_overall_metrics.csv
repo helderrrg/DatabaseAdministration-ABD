@@ -1,0 +1,4 @@
+,random_page_cost_0.9,random_page_cost_0.7,random_page_cost_1.1,new_baseline6
+Throughput (txn/s),1263.8781999999999,1280.9761999999998,1107.1380000000001,786.4738
+Total Latency (ms),12.473,12.3468,14.287,20.0956
+Abort Rate (%),0.0,0.0,0.0,0.0

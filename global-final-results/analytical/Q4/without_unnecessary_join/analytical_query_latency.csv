@@ -1,0 +1,2 @@
+query,baseline,without_unnecessary_join
+Q1_CountRepo,23932.694,8658.77

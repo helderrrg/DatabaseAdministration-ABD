@@ -1,0 +1,2 @@
+query,baseline,without_unnecessary_join,star_username_index,final_version
+Q1_CountRepo,23932.694,8658.77,3627.518,2702.7200000000003

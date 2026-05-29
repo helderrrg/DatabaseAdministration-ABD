@@ -1,0 +1,21 @@
+Setting up
+Warmup
+Started
+Response time per function (ms)
+-------------------------------
+CreateRepository = 6.057
+StarRepository = 6.791
+CreateCommit = 9.592
+CreateTicket = 5.323
+CloseTicket = 5.246
+GetRepositoryInfo = 6.697
+GetRepositoriesByLanguage = 396.394
+GetUserInfo = 3.489
+GetTicketInfo = 1.824
+SearchRepositories = 45.283
+
+Overall metrics
+---------------
+throughput (txn/s) = 517.262
+response time (ms) = 28.394
+abort rate (%) = 0.000

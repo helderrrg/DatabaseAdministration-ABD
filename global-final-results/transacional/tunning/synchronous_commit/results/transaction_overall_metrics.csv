@@ -1,0 +1,4 @@
+,new_baseline5,synchronous_commit_off
+Throughput (txn/s),829.434,764.7412
+Total Latency (ms),18.566,21.2066
+Abort Rate (%),0.0,0.0
